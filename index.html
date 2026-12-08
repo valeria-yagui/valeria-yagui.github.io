@@ -82,22 +82,27 @@ layout: default
           <p class="where">{{ ed.school }}</p>
           {% if ed.note %}<p class="note">{{ ed.note }}</p>{% endif %}
         </div>
-      </a>
+      </li>
       {% endfor %}
-    </div>
+    </ol>
   </div>
 </section>
 
 <section class="section wrap" id="certifications">
   <header class="section-head">
     <h2>Certifications</h2>
-</header>
+  </header>
   <div class="section-body narrow">
     <ol class="timeline">
       {% for c in site.data.certifications %}
-      <li><span>{{ c.name }}</span><span class="muted">{{ c.issuer }} · {{ c.date }}</span></li>
+      <li>
+        <span class="when">{{ c.issuer }} · {{ c.date }}</span>
+        <div>
+          <h3>{{ c.name }}</h3>
+        </div>
+      </li>
       {% endfor %}
-    </div>
+    </ol>
   </div>
 </section>
 
