@@ -11,10 +11,12 @@ layout: default
   </div>
 </section>
 
-<section class="row wrap" id="about">
-  <p class="label">About</p>
-  <div class="row-body">
+<section class="section wrap" id="about">
+  <header class="section-head">
+    <p class="label">About</p>
     <h2>Business background, data toolkit.</h2>
+  </header>
+  <div class="section-body narrow">
     <p>I studied business administration in Peru and worked on the operations side of online retail: onboarding sellers, managing product content and supporting marketplace clients. That's where I learned that good data work starts with understanding the process behind the numbers.</p>
     <p>Today I combine that experience with analytics: modelling data in SQL, building dashboards in Power BI and Qlik Sense, and analysing it in R and Databricks.</p>
 
@@ -26,10 +28,12 @@ layout: default
   </div>
 </section>
 
-<section class="row wrap" id="projects">
-  <p class="label">Selected work</p>
-  <div class="row-body">
-    <h2>Projects</h2>
+<section class="section wrap" id="projects">
+  <header class="section-head">
+    <p class="label">Selected work</p>
+    <h2>My Projects</h2>
+  </header>
+  <div class="section-body">
     <div class="project-grid">
       {% assign projects = site.projects | sort: "order" %}
       {% for p in projects %}
@@ -46,10 +50,12 @@ layout: default
   </div>
 </section>
 
-<section class="row wrap" id="experience">
-  <p class="label">Experience</p>
-  <div class="row-body">
+<section class="section wrap" id="experience">
+  <header class="section-head">
+    <p class="label">Experience</p>
     <h2>Where I've worked</h2>
+  </header>
+  <div class="section-body narrow">
     <ol class="timeline">
       {% for job in site.data.experience %}
       <li>
@@ -65,9 +71,12 @@ layout: default
   </div>
 </section>
 
-<section class="row wrap" id="education">
-  <p class="label">Education</p>
-  <div class="row-body">
+<section class="section wrap" id="education">
+  <header class="section-head">
+    <p class="label">Education &amp; Certifications</p>
+    <h2>Education</h2>
+  </header>
+  <div class="section-body narrow">
     <ol class="timeline">
       {% for ed in site.data.education %}
       <li>
@@ -81,7 +90,7 @@ layout: default
       {% endfor %}
     </ol>
 
-    <h3 class="subhead">Certifications</h3>
+    <h3 class="subhead" id="certifications">Certifications</h3>
     <ul class="certs">
       {% for c in site.data.certifications %}
       <li><span>{{ c.name }}</span><span class="muted">{{ c.issuer }} · {{ c.date }}</span></li>
@@ -90,11 +99,13 @@ layout: default
   </div>
 </section>
 
-<section class="row wrap" id="contact">
-  <p class="label">Contact</p>
-  <div class="row-body">
+<section class="section wrap" id="contact">
+  <header class="section-head">
+    <p class="label">Contact</p>
     <h2>Let's talk.</h2>
-    <p>I'm happy to hear about data analysis roles, projects or just to connect.</p>
+  </header>
+  <div class="section-body narrow">
+    <p class="center">I'm happy to hear about data analysis roles, projects or just to connect.</p>
     <ul class="contact-list">
       {% if site.email != "" %}<li><span class="label">Email</span><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>{% endif %}
       <li><span class="label">LinkedIn</span><a href="https://www.linkedin.com/in/{{ site.linkedin_username }}/" target="_blank" rel="noopener">linkedin.com/in/{{ site.linkedin_username }}</a></li>
