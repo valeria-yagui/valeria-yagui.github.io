@@ -1,0 +1,36 @@
+# ------------------------------------------------------------------
+#  Site settings — edit these values, then upload the file again.
+# ------------------------------------------------------------------
+title: Valeria Yagui Nishii
+role: Data Analysis · Digital Business · E-Commerce
+description: >-
+  Master's student in Digital Business Management at Hochschule Pforzheim
+  and working student in data analysis. Projects in SQL, Power BI, R and Databricks.
+location: Pforzheim, Germany
+url: https://valeria-yagui.github.io
+baseurl: ""
+
+github_username: valeria-yagui
+linkedin_username: valeria-yagui-nishii
+# Add your email between the quotes to show it in the Contact section,
+# e.g.  email: "valeria@example.com"   — leave empty to hide it.
+email: ""
+
+# ------------------------------------------------------------------
+#  Projects: one file per project in the _projects folder.
+# ------------------------------------------------------------------
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: project
+
+markdown: kramdown
+exclude:
+  - README.md

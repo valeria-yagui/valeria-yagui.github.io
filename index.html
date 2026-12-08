@@ -1,0 +1,105 @@
+---
+layout: default
+---
+<section class="hero wrap" id="home">
+  <img class="portrait" src="{{ '/assets/images/profile.jpg' | relative_url }}" alt="Portrait of Valeria Yagui Nishii" width="240" height="240">
+  <div class="hero-text">
+    <h1>Valeria Yagui Nishii</h1>
+    <p class="lede">I'm a Master's student in Digital Business Management at Hochschule Pforzheim and a working student in data analysis at Philips. I turn business data into reports and dashboards that help teams decide.</p>
+    <p>Before moving to Germany, I spent almost four years in e-commerce and marketplace operations in Lima, supporting sellers, improving workflows and building reports with Power BI and SQL.</p>
+    <p class="small muted">{{ site.location }} · Spanish, English, German (B1)</p>
+  </div>
+</section>
+
+<section class="row wrap" id="about">
+  <p class="label">About</p>
+  <div class="row-body">
+    <h2>Business background, data toolkit.</h2>
+    <p>I studied business administration in Peru and worked on the operations side of online retail: onboarding sellers, managing product content and supporting marketplace clients. That's where I learned that good data work starts with understanding the process behind the numbers.</p>
+    <p>Today I combine that experience with analytics: modelling data in SQL, building dashboards in Power BI and Qlik Sense, and analysing it in R and Databricks.</p>
+
+    <dl class="skills">
+      <div><dt>Data &amp; BI</dt><dd>SQL Server · T-SQL · Power BI · Qlik Sense · Excel</dd></div>
+      <div><dt>Analysis</dt><dd>R · SAS · Python (Jupyter) · Databricks</dd></div>
+      <div><dt>Business</dt><dd>E-commerce · Marketplace operations · Project portfolio management · Process improvement</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="row wrap" id="projects">
+  <p class="label">Selected work</p>
+  <div class="row-body">
+    <h2>Projects</h2>
+    <div class="project-grid">
+      {% assign projects = site.projects | sort: "order" %}
+      {% for p in projects %}
+      <a class="card" href="{{ p.url | relative_url }}">
+        <div class="card-img"><img src="{{ p.image | relative_url }}" alt="" loading="lazy"></div>
+        <div class="card-text">
+          <h3>{{ p.title }}</h3>
+          <p>{{ p.summary }}</p>
+          {% if p.tags %}<ul class="tags">{% for t in p.tags %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="row wrap" id="experience">
+  <p class="label">Experience</p>
+  <div class="row-body">
+    <h2>Where I've worked</h2>
+    <ol class="timeline">
+      {% for job in site.data.experience %}
+      <li>
+        <span class="when">{{ job.dates }}</span>
+        <div>
+          <h3>{{ job.role }}</h3>
+          <p class="where">{{ job.company }} · {{ job.place }}</p>
+          {% if job.note %}<p class="note">{{ job.note }}</p>{% endif %}
+        </div>
+      </li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="row wrap" id="education">
+  <p class="label">Education</p>
+  <div class="row-body">
+    <ol class="timeline">
+      {% for ed in site.data.education %}
+      <li>
+        <span class="when">{{ ed.dates }}</span>
+        <div>
+          <h3>{{ ed.degree }}</h3>
+          <p class="where">{{ ed.school }}</p>
+          {% if ed.note %}<p class="note">{{ ed.note }}</p>{% endif %}
+        </div>
+      </li>
+      {% endfor %}
+    </ol>
+
+    <h3 class="subhead">Certifications</h3>
+    <ul class="certs">
+      {% for c in site.data.certifications %}
+      <li><span>{{ c.name }}</span><span class="muted">{{ c.issuer }} · {{ c.date }}</span></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="row wrap" id="contact">
+  <p class="label">Contact</p>
+  <div class="row-body">
+    <h2>Let's talk.</h2>
+    <p>I'm happy to hear about data analysis roles, projects or just to connect.</p>
+    <ul class="contact-list">
+      {% if site.email != "" %}<li><span class="label">Email</span><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>{% endif %}
+      <li><span class="label">LinkedIn</span><a href="https://www.linkedin.com/in/{{ site.linkedin_username }}/" target="_blank" rel="noopener">linkedin.com/in/{{ site.linkedin_username }}</a></li>
+      <li><span class="label">GitHub</span><a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener">github.com/{{ site.github_username }}</a></li>
+      <li><span class="label">Based in</span><span>{{ site.location }}</span></li>
+    </ul>
+  </div>
+</section>
