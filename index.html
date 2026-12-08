@@ -29,7 +29,6 @@ layout: default
 
 <section class="section wrap" id="projects">
   <header class="section-head">
-    <p class="label">Selected work</p>
     <h2>My Projects</h2>
   </header>
   <div class="section-body">
@@ -51,8 +50,7 @@ layout: default
 
 <section class="section wrap" id="experience">
   <header class="section-head">
-    <p class="label">Experience</p>
-    <h2>Where I've worked</h2>
+    <h2>My work experience</h2>
   </header>
   <div class="section-body narrow">
     <ol class="timeline">
@@ -72,7 +70,6 @@ layout: default
 
 <section class="section wrap" id="education">
   <header class="section-head">
-    <p class="label">Education &amp; Certifications</p>
     <h2>Education</h2>
   </header>
   <div class="section-body narrow">
@@ -85,16 +82,22 @@ layout: default
           <p class="where">{{ ed.school }}</p>
           {% if ed.note %}<p class="note">{{ ed.note }}</p>{% endif %}
         </div>
-      </li>
+      </a>
       {% endfor %}
-    </ol>
+    </div>
+  </div>
+</section>
 
-    <h3 class="subhead" id="certifications">Certifications</h3>
-    <ul class="certs">
+<section class="section wrap" id="certifications">
+  <header class="section-head">
+    <h2>Certifications</h2>
+</header>
+  <div class="section-body narrow">
+    <ol class="timeline">
       {% for c in site.data.certifications %}
       <li><span>{{ c.name }}</span><span class="muted">{{ c.issuer }} · {{ c.date }}</span></li>
       {% endfor %}
-    </ul>
+    </div>
   </div>
 </section>
 
