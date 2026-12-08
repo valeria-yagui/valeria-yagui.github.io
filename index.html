@@ -5,9 +5,9 @@ layout: default
   <img class="portrait" src="{{ '/assets/images/profile.jpg' | relative_url }}" alt="Portrait of Valeria Yagui Nishii" width="240" height="240">
   <div class="hero-text">
     <h1>Valeria Yagui Nishii</h1>
-    <p class="lede">I'm a Master's student in Digital Business Management at Hochschule Pforzheim and a working student in data analysis at Philips. I turn business data into reports and dashboards that help teams decide.</p>
+    <p class="lede">I'm a Master's student in Digital Business Management at Hochschule Pforzheim and a working student in data analysis at Philips.</p>
     <p>Before moving to Germany, I spent almost four years in e-commerce and marketplace operations in Lima, supporting sellers, improving workflows and building reports with Power BI and SQL.</p>
-    <p class="small muted">{{ site.location }} · Spanish, English, German (B1)</p>
+    <p class="small muted">{{ site.location }} · Spanish, English, German</p>
   </div>
 </section>
 
@@ -20,9 +20,9 @@ layout: default
     <p>Today I combine that experience with analytics: modelling data in SQL, building dashboards in Power BI and Qlik Sense, and analysing it in R and Databricks.</p>
 
     <dl class="skills">
-      <div><dt>Data &amp; BI</dt><dd>SQL Server · T-SQL · Power BI · Qlik Sense · Excel</dd></div>
+      <div><dt>Data &amp; BI</dt><dd>SQL Server · Power BI · Qlik Sense · Excel</dd></div>
       <div><dt>Analysis</dt><dd>R · SAS · Python (Jupyter) · Databricks</dd></div>
-      <div><dt>Business</dt><dd>E-commerce · Marketplace operations · Project portfolio management · Process improvement</dd></div>
+      <div><dt>Business</dt><dd>E-commerce · Marketplace operations · Saas · Process improvement</dd></div>
     </dl>
   </div>
 </section>
@@ -53,6 +53,7 @@ layout: default
     <h2>My work experience</h2>
   </header>
   <div class="section-body narrow">
+    <p>I have built my work experience across different company sizes and markets, starting locally in Peru, moving into regional retail, and later working with international organizations.</p>
     <ol class="timeline">
       {% for job in site.data.experience %}
       <li>
@@ -70,9 +71,10 @@ layout: default
 
 <section class="section wrap" id="education">
   <header class="section-head">
-    <h2>Education</h2>
+    <h2>My education</h2>
   </header>
   <div class="section-body narrow">
+    <p>I had the opportunity to study in four different countries: Peru, USA, France and Germany</p>
     <ol class="timeline">
       {% for ed in site.data.education %}
       <li>
@@ -90,9 +92,10 @@ layout: default
 
 <section class="section wrap" id="certifications">
   <header class="section-head">
-    <h2>Certifications</h2>
+    <h2>My certifications</h2>
   </header>
   <div class="section-body narrow">
+    <p>Here are some of my most recent certifications.</p>
     <ol class="timeline">
       {% for c in site.data.certifications %}
       <li>
@@ -111,7 +114,7 @@ layout: default
     <h2>Contact</h2>
   </header>
   <div class="section-body narrow">
-    <p class="center">Let's talk! I'm happy to hear about data analysis roles, projects or just to connect.</p>
+    <p class="center">Let's talk! I'm happy to hear about data analysis or process optimization roles, projects or just to connect.</p>
     <ul class="contact-list">
       {% if site.email != "" %}<li><span class="label">Email</span><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>{% endif %}
       <li><span class="label">LinkedIn</span><a href="https://www.linkedin.com/in/{{ site.linkedin_username }}/" target="_blank" rel="noopener">linkedin.com/in/{{ site.linkedin_username }}</a></li>
