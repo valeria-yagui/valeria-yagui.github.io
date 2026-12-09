@@ -124,6 +124,18 @@ p { margin: 0 0 1em; }
 .where { margin: 0; color: var(--ink-soft); }
 .note { margin: .35em 0 0; font-size: .95rem; }
 
+.flag {
+  display: inline-block;
+  width: 18px;
+  height: auto;
+  margin-left: 7px;
+  border-radius: 2px;
+  vertical-align: middle;
+  position: relative;
+  top: -1px;
+  box-shadow: 0 0 0 1px rgba(29, 26, 23, .12);
+}
+
 .certs { list-style: none; padding: 0; margin: .6em 0 0; }
 .certs li { display: flex; justify-content: space-between; gap: 24px; padding: 12px 0; border-top: 1px solid var(--line); }
 .certs li span:last-child { font-size: .92rem; text-align: right; white-space: nowrap; }
@@ -157,8 +169,8 @@ p { margin: 0 0 1em; }
   transition: background .2s, color .2s;
 }
 .button:hover { background: var(--ink); color: var(--bg); }
-.project-cover { margin: 48px 0 0; max-width: 760px; border-radius: 6px; overflow: hidden; background: var(--bg-soft); }
-.project-cover img { width: 100%; height: auto; display: block; }
+.project-cover { margin: 48px 0 0; max-width: 640px; border-radius: 6px; overflow: hidden; aspect-ratio: 4 / 3; background: var(--bg-soft); }
+.project-cover img { width: 100%; height: 100%; object-fit: cover; }
 .project-notes { max-width: 760px; margin-top: 48px; }
 .readme-block { margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--line); }
 .readme-block > .label { margin-bottom: 20px; }
