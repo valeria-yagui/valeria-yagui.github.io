@@ -60,7 +60,7 @@ layout: default
         <span class="when">{{ job.dates }}</span>
         <div>
           <h3>{{ job.role }}</h3>
-          <p class="where">{{ job.company }} · {{ job.place }}</p>
+          <p class="where">{{ job.company }} · {{ job.place }}{% if job.country %} <img class="flag" src="https://flagcdn.com/{{ job.country }}.svg" alt="{{ job.country | upcase }} flag">{% endif %}</p>
           {% if job.note %}<p class="note">{{ job.note }}</p>{% endif %}
         </div>
       </li>
@@ -81,7 +81,7 @@ layout: default
         <span class="when">{{ ed.dates }}</span>
         <div>
           <h3>{{ ed.degree }}</h3>
-          <p class="where">{{ ed.school }}</p>
+          <p class="where">{{ ed.school }}{% if ed.country %} <img class="flag" src="https://flagcdn.com/{{ ed.country }}.svg" alt="{{ ed.country | upcase }} flag">{% endif %}</p>
           {% if ed.note %}<p class="note">{{ ed.note }}</p>{% endif %}
         </div>
       </li>
