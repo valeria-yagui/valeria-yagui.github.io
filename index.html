@@ -110,6 +110,25 @@ layout: default
   </div>
 </section>
 
+<section class="section wrap" id="publications">
+  <header class="section-head">
+    <h2>My publications</h2>
+  </header>
+  <div class="section-body narrow">
+    <p>Academic articles I co-authored during my undergraduate studies in Peru.</p>
+    <ol class="pub-list">
+      {% for pub in site.data.publications %}
+      <li>
+        <h3>{{ pub.title }}</h3>
+        <p class="where">{{ pub.journal }}</p>
+        <p class="note">{{ pub.authors }}</p>
+        <a class="button" href="{{ pub.url }}" target="_blank" rel="noopener">Read the publication <span aria-hidden="true">↗</span></a>
+      </li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+
 <section class="section wrap" id="contact">
   <header class="section-head">
     <h2>Contact</h2>

@@ -140,6 +140,15 @@ p { margin: 0 0 1em; }
 .certs li { display: flex; justify-content: space-between; gap: 24px; padding: 12px 0; border-top: 1px solid var(--line); }
 .certs li span:last-child { font-size: .92rem; text-align: right; white-space: nowrap; }
 
+/* ---------- Publications ---------- */
+.pub-list { list-style: none; padding: 0; margin: 1.6em 0 0; }
+.pub-list li { padding: 26px 0; border-top: 1px solid var(--line); }
+.pub-list li:first-child { border-top: 0; padding-top: 6px; }
+.pub-list h3 { font-size: 1.15rem; margin-bottom: .35em; }
+.pub-list .where { margin-bottom: .2em; }
+.pub-list .note { margin-bottom: 16px; }
+.pub-list .button { font-size: .88rem; padding: 9px 18px; }
+
 /* ---------- Contact ---------- */
 .contact-list { list-style: none; padding: 0; margin: 1.6em 0 0; max-width: 620px; }
 .contact-list li { display: grid; grid-template-columns: 120px 1fr; gap: 16px; padding: 14px 0; border-top: 1px solid var(--line); align-items: baseline; }
